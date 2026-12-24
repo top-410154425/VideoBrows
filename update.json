@@ -1,10 +1,10 @@
 {
-  "versionCode": 281,
-  "versionName": "2.181",
+  "versionCode": 282,
+  "versionName": "2.182",
   "apkUrl": "https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.181.apk",
   "size": 606935,
   "sha256": "b6f1a6f6d418f9230817b10a7c21518cdcedbc535638364693d164db79067ac7",
-  "notes": "1. 捐赠页「分享到微信」只转发捐赠二维码图片，弹窗标题与按钮左右对齐\n2. 修复检查新版本时更新弹窗与设置菜单重叠；「关于本应用」副标题改为「升级及反馈」\n3. 修复电视端（Android 5.1）应用内升级失败，下载与系统安装器全流程可用",
+  "notes": "1. 修复电视端（Android 5.1）应用内升级失败，下载与系统安装器全流程可用",
   "minVersionCode": 0,
   "publishedAt": "2026-12-24"
 }
