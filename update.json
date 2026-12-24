@@ -1,10 +1,10 @@
 {
-  "versionCode": 280,
-  "versionName": "2.180",
-  "apkUrl": "https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.180.apk",
+  "versionCode": 281,
+  "versionName": "2.181",
+  "apkUrl": "https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.181.apk",
   "size": 606935,
-  "sha256": "1acb267edf742cbc361824130f7fb013badaf62f6a5f45e03be00140a16740ec",
-  "notes": "1. 更新设置与日志导出统一移入「设置 → 关于本应用」\n2. 捐赠页新增「分享给好友」，精简重复文案\n3. 修复日志导出点击无反应，导出后保存到系统下载目录，自动只保留最近 3 份\n4. 修复从通知栏切走再返回时首页丢失当前分类",
+  "sha256": "b6f1a6f6d418f9230817b10a7c21518cdcedbc535638364693d164db79067ac7",
+  "notes": "1. 捐赠页「分享到微信」只转发捐赠二维码图片，弹窗标题与按钮左右对齐\n2. 修复检查新版本时更新弹窗与设置菜单重叠；「关于本应用」副标题改为「升级及反馈」\n3. 修复电视端（Android 5.1）应用内升级失败，下载与系统安装器全流程可用",
   "minVersionCode": 0,
   "publishedAt": "2026-12-24"
 }
