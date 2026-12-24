@@ -1,10 +1,10 @@
 {
-  "versionCode": 279,
-  "versionName": "2.179",
-  "apkUrl": "https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.179.apk",
-  "size": 602839,
-  "sha256": "afab21dd809e5625e33a763d3869bc3e8b5b328d03b798a99e108c90b9947aa4",
-  "notes": "1. 设置新增「捐赠 - 支持作者」与捐赠二维码\n2. 设置新增「日志下载 · 反馈 bug」，一键导出并分享日志\n3. 新增应用内更新与「更新提醒」开关（设置 · 数据源与更新）\n4. 关于页增加作者：酷安@top大佬\n5. 修复切桌面进程被回收后回来偶发显示已屏蔽页绕过密码",
+  "versionCode": 280,
+  "versionName": "2.180",
+  "apkUrl": "https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.180.apk",
+  "size": 606935,
+  "sha256": "1acb267edf742cbc361824130f7fb013badaf62f6a5f45e03be00140a16740ec",
+  "notes": "1. 更新设置与日志导出统一移入「设置 → 关于本应用」\n2. 捐赠页新增「分享给好友」，精简重复文案\n3. 修复日志导出点击无反应，导出后保存到系统下载目录，自动只保留最近 3 份\n4. 修复从通知栏切走再返回时首页丢失当前分类",
   "minVersionCode": 0,
   "publishedAt": "2026-12-24"
 }
