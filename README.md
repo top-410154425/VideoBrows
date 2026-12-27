@@ -15,7 +15,7 @@
 
 | 版本 | 文件 | 大小 |
 |---|---|---|
-| v2.203（versionCode 303） | [VideoBrowser-v2.203.apk](https://gitee.com/topdalao/VideoBrows/raw/master/apk/VideoBrowser-v2.203.apk) | 627,415 B |
+| v2.203（versionCode 303） | [VideoBrowser-v2.203.apk](apk/VideoBrowser-v2.203.apk) | 627,415 B |
 
 - SHA-256（v2.203）：`cb7c07a170bbb507f30c0fe24d1e8d44e55fd86a2837073b41786bb2422c65c5`
 - 直接下载到手机或电视安装即可；已装旧版可在应用内「检查新版本」升级。
